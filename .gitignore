@@ -7,3 +7,4 @@ venv/
 out/
 outputs/
 .streamlit/
+.gstack/
